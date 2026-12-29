@@ -1,1 +1,1 @@
-updated feature branch content
+this is my final feature file after resolved conflicts
